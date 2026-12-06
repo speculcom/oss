@@ -1,6 +1,6 @@
 # 开源 AI 工具库
 
-> 136 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
+> 148 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
 
 - [首页](https://oss.specul.com/)
 - [全部仓库](https://oss.specul.com/all.html)
@@ -153,3 +153,15 @@
 - [Pipecat](https://oss.specul.com/repos/pipecat.html) — 面向语音与多模态应用的实时管线框架：把 transport、VAD、STT、LLM、TTS 与打断串成可观测的帧流。 许可 BSD-2-Clause。
 - [CVAT](https://oss.specul.com/repos/cvat.html) — 图像、视频、音频与 3D 数据的标注平台：框、多边形、关键点、轨迹、审核与团队协作都在一套 Web 应用里。 许可 MIT。
 - [Steel Browser](https://oss.specul.com/repos/steel-browser.html) — 给 AI Agent 用的开源浏览器 API：会话、Cookie、代理、截图、PDF 与动作接口打包成可自托管的沙箱。 许可 Apache-2.0。
+- [Candle](https://oss.specul.com/repos/candle.html) — Hugging Face 出品的 Rust 极简机器学习框架：无 Python 依赖，可在本地、服务器与浏览器（WASM）跑推理与微调。 许可 Apache-2.0。
+- [Tokenizers](https://oss.specul.com/repos/tokenizers.html) — Hugging Face 的高性能分词器：Rust 内核、Python/Rust/Node 绑定，训练与推理都快，是 Transformers 的底层组件。 许可 Apache-2.0。
+- [Text Embeddings Inference](https://oss.specul.com/repos/tei.html) — Hugging Face 的向量/序列分类推理服务：Rust 编写， screened pooling、批处理与量化，OpenAI 兼容 API。 许可 Apache-2.0。
+- [DataTrove](https://oss.specul.com/repos/datatrove.html) — Hugging Face 的数据处理流水线框架：把抓取、清洗、去重、过滤写成可组合的 Block，支持单机与分布式。 许可 Apache-2.0。
+- [Nanotron](https://oss.specul.com/repos/nanotron.html) — Hugging Face 的极简 3D 并行大模型训练库：张量/流水/数据并行都显式可控，面向研究与可复现。 许可 Apache-2.0。
+- [LightEval](https://oss.specul.com/repos/lighteval.html) — Hugging Face 的一站式 LLM 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。 许可 MIT。
+- [LeRobot](https://oss.specul.com/repos/lerobot.html) — Hugging Face 的机器人端到端学习库：统一数据集、策略模型与真实/仿真机器人接口，把具身智能流程开源化。 许可 Apache-2.0。
+- [Speech-to-Speech](https://oss.specul.com/repos/speech-to-speech.html) — Hugging Face 的开源语音 agent 流水线：把 VAD、ASR、LLM、TTS 串成可本地跑的实时语音对话。 许可 Apache-2.0。
+- [Open-R1](https://oss.specul.com/repos/open-r1.html) — Hugging Face 对 DeepSeek-R1 的完全开源复现：公开数据、训练脚本与评测，推动推理模型可复现研究。 许可 Apache-2.0。
+- [Opik](https://oss.specul.com/repos/opik.html) — Comet 开源的 LLM 追踪、评测与监控平台：trace 树、数据集实验、LLM 评审与生产看板，可完全自托管。 许可 Apache-2.0。
+- [MCP Toolbox for Databases](https://oss.specul.com/repos/mcp-toolbox.html) — Google 开源的数据库 MCP server：把数据库连接池、认证与工具定义集中管理，让 coding agent 安全查库。 许可 Apache-2.0。
+- [MarkItDown](https://oss.specul.com/repos/markitdown.html) — 微软开源的文件转 Markdown 工具：PDF、Office、图片、音频、HTML 等转结构化 Markdown，便于喂给 LLM。 许可 MIT。
