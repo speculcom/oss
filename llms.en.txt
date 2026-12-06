@@ -1,6 +1,6 @@
 # Specul OSS — Open-source AI tool library
 
-> 136 AI open-source repositories in 7 scenes: agent frameworks, RAG, local inference, multimodal, speech, evaluation, training and fine-tuning. Licence, activity, dependencies, onboarding cost and "not for" are stated. No ranking, no security endorsement.
+> 148 AI open-source repositories in 7 scenes: agent frameworks, RAG, local inference, multimodal, speech, evaluation, training and fine-tuning. Licence, activity, dependencies, onboarding cost and "not for" are stated. No ranking, no security endorsement.
 
 - [Home](https://oss.specul.com/)
 - [All repositories](https://oss.specul.com/all.html)
@@ -152,3 +152,15 @@
 - [Pipecat](https://oss.specul.com/repos/pipecat.html) — 面向语音与多模态应用的实时管线框架：把 transport、VAD、STT、LLM、TTS 与打断串成可观测的帧流。 Licence: BSD-2-Clause.
 - [CVAT](https://oss.specul.com/repos/cvat.html) — 图像、视频、音频与 3D 数据的标注平台：框、多边形、关键点、轨迹、审核与团队协作都在一套 Web 应用里。 Licence: MIT.
 - [Steel Browser](https://oss.specul.com/repos/steel-browser.html) — 给 AI Agent 用的开源浏览器 API：会话、Cookie、代理、截图、PDF 与动作接口打包成可自托管的沙箱。 Licence: Apache-2.0.
+- [Candle](https://oss.specul.com/en/repos/candle.html) — A minimalist Rust ML framework from Hugging Face: no Python runtime, inference and fine-tuning locally, on servers or in the browser via WASM. License Apache-2.0.
+- [Tokenizers](https://oss.specul.com/en/repos/tokenizers.html) — Hugging Face’s high-performance tokenizer: Rust core with Python/Rust/Node bindings, fast for both training and inference, and the engine under Transformers. License Apache-2.0.
+- [Text Embeddings Inference](https://oss.specul.com/en/repos/tei.html) — Hugging Face’s embedding and sequence-classification server in Rust: optimized pooling, batching and quantization with an OpenAI-compatible API. License Apache-2.0.
+- [DataTrove](https://oss.specul.com/en/repos/datatrove.html) — Hugging Face’s data-processing framework: composable blocks for download, cleaning, deduplication and filtering, on one machine or a cluster. License Apache-2.0.
+- [Nanotron](https://oss.specul.com/en/repos/nanotron.html) — Hugging Face’s minimal 3D-parallelism training library: explicit tensor/pipeline/data parallelism for reproducible research training. License Apache-2.0.
+- [LightEval](https://oss.specul.com/en/repos/lighteval.html) — Hugging Face’s all-in-one LLM evaluation toolkit: multiple backends, hundreds of tasks and custom metrics in a single process. License MIT.
+- [LeRobot](https://oss.specul.com/en/repos/lerobot.html) — Hugging Face’s end-to-end robot learning library: unified datasets, policies and real/sim robot interfaces for open embodied AI. License Apache-2.0.
+- [Speech-to-Speech](https://oss.specul.com/en/repos/speech-to-speech.html) — Hugging Face’s open voice-agent pipeline: VAD, ASR, LLM and TTS chained into a real-time spoken dialogue you can run locally. License Apache-2.0.
+- [Open-R1](https://oss.specul.com/en/repos/open-r1.html) — Hugging Face’s fully open reproduction of DeepSeek-R1: public data, training scripts and evaluations for reproducible reasoning research. License Apache-2.0.
+- [Opik](https://oss.specul.com/en/repos/opik.html) — Comet’s open-source LLM tracing, evaluation and monitoring platform: trace trees, dataset experiments, LLM judges and production dashboards, fully self-hostable. License Apache-2.0.
+- [MCP Toolbox for Databases](https://oss.specul.com/en/repos/mcp-toolbox.html) — Google’s open-source MCP server for databases: centralize connection pooling, auth and tool definitions so coding agents can query safely. License Apache-2.0.
+- [MarkItDown](https://oss.specul.com/en/repos/markitdown.html) — Microsoft’s open-source file-to-Markdown tool: PDF, Office, images, audio and HTML into LLM-friendly structured Markdown. License MIT.
