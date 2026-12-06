@@ -4,6 +4,18 @@
   <url><loc>https://oss.specul.com/all.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/compare.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/about.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/candle.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/tokenizers.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/tei.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/datatrove.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/nanotron.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/lighteval.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/lerobot.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/speech-to-speech.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/open-r1.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/opik.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/mcp-toolbox.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/markitdown.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://oss.specul.com/scenes/agent-frameworks.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/scenes/rag-knowledge.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/scenes/local-inference.html</loc><lastmod>2026-11-20</lastmod></url>
@@ -294,4 +306,16 @@
   <url><loc>https://oss.specul.com/en/scenes/rag-knowledge.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/speech-audio.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/training-finetune.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/candle.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/tokenizers.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/tei.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/datatrove.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/nanotron.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/lighteval.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/lerobot.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/speech-to-speech.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/open-r1.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/opik.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/mcp-toolbox.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/markitdown.html</loc></url>
 </urlset>
