@@ -4,6 +4,8 @@
   <url><loc>https://oss.specul.com/all.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/compare.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/about.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/forma.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/formal-papers.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://oss.specul.com/repos/candle.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://oss.specul.com/repos/tokenizers.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://oss.specul.com/repos/tei.html</loc><lastmod>2026-12-06</lastmod></url>
@@ -318,4 +320,6 @@
   <url><loc>https://oss.specul.com/en/repos/opik.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/mcp-toolbox.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/markitdown.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/forma.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/formal-papers.html</loc></url>
 </urlset>
