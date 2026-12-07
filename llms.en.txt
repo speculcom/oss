@@ -1,6 +1,6 @@
 # Specul OSS — Open-source AI tool library
 
-> 148 AI open-source repositories in 7 scenes: agent frameworks, RAG, local inference, multimodal, speech, evaluation, training and fine-tuning. Licence, activity, dependencies, onboarding cost and "not for" are stated. No ranking, no security endorsement.
+> 150 AI open-source repositories in 7 scenes: agent frameworks, RAG, local inference, multimodal, speech, evaluation, training and fine-tuning. Licence, activity, dependencies, onboarding cost and "not for" are stated. No ranking, no security endorsement.
 
 - [Home](https://oss.specul.com/)
 - [All repositories](https://oss.specul.com/all.html)
@@ -164,3 +164,5 @@
 - [Opik](https://oss.specul.com/en/repos/opik.html) — Comet’s open-source LLM tracing, evaluation and monitoring platform: trace trees, dataset experiments, LLM judges and production dashboards, fully self-hostable. License Apache-2.0.
 - [MCP Toolbox for Databases](https://oss.specul.com/en/repos/mcp-toolbox.html) — Google’s open-source MCP server for databases: centralize connection pooling, auth and tool definitions so coding agents can query safely. License Apache-2.0.
 - [MarkItDown](https://oss.specul.com/en/repos/markitdown.html) — Microsoft’s open-source file-to-Markdown tool: PDF, Office, images, audio and HTML into LLM-friendly structured Markdown. License MIT.
+- [Forma](https://oss.specul.com/en/repos/forma.html) — A pure-Rust headless 3D modelling engine for AI agents, with CLI and MCP interfaces, replacing Python bpy driving a 953 MB headless Blender. License GPL-3.0.
+- [Formal Papers](https://oss.specul.com/en/repos/formal-papers.html) — DeepMind’s open Lean 4 formalisation collection covering mathematics and computer science papers, roughly 28,000 machine-checked formalisations. License Apache-2.0.
